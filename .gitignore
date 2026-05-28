@@ -1,0 +1,16 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+/build
+/captures
+.externalNativeBuild
+**/build
+**/.DS_Store
+/node_modules
+/.env
+releases/
+gradle-8.1.1/
+gradle-8.1.1-bin.zip
+*.tmp
+tools/gradle-8.11.1/

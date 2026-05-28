@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/brand_background" />
+
+    <item
+        android:top="-120dp"
+        android:right="-60dp">
+        <shape android:shape="oval">
+            <size
+                android:width="320dp"
+                android:height="320dp" />
+            <solid android:color="#14F59E0B" />
+        </shape>
+    </item>
+
+    <item
+        android:bottom="-100dp"
+        android:left="-70dp">
+        <shape android:shape="oval">
+            <size
+                android:width="280dp"
+                android:height="280dp" />
+            <solid android:color="#160F766E" />
+        </shape>
+    </item>
+</layer-list>

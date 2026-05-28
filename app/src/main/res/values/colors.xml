@@ -1,0 +1,17 @@
+<resources>
+    <color name="brand_primary">#0F766E</color>
+    <color name="brand_primary_dark">#115E59</color>
+    <color name="brand_accent">#F59E0B</color>
+    <color name="brand_background">#F7F1E8</color>
+    <color name="brand_surface">#FFFDFC</color>
+    <color name="brand_text_primary">#16211D</color>
+    <color name="brand_text_secondary">#5D665F</color>
+    <color name="brand_success">#1D9A6C</color>
+    <color name="brand_success_soft">#D9F4E8</color>
+    <color name="brand_border">#E8DED0</color>
+    <color name="brand_chip">#F2E4C5</color>
+    <color name="brand_danger">#B93815</color>
+    <color name="brand_danger_soft">#FBE6DE</color>
+    <color name="brand_badge">#F97316</color>
+    <color name="launcher_icon_background">#0E5C56</color>
+</resources>

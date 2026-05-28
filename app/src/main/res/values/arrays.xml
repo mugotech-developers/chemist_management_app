@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="user_role_options">
+        <item>@string/user_role_user</item>
+        <item>@string/user_role_admin</item>
+    </string-array>
+</resources>
