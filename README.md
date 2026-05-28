@@ -1,6 +1,6 @@
-# OTP Verification App
+# Chemist Management App
 
-This workspace contains a simple Android app and a sample Node.js backend API for secure OTP verification.
+This workspace contains a simple Android app and a sample Node.js backend API for Chemist Management App.
 
 ## Android App
 - Language: Kotlin
@@ -10,9 +10,7 @@ This workspace contains a simple Android app and a sample Node.js backend API fo
 
 ## Backend
 - Node.js + Express
-- Email sending via SendGrid
-- OTP stored in-memory with expiration and attempt limits
-
+- 
 ## Setup
 1. Open the project in Android Studio.
 2. Sync Gradle.
@@ -25,9 +23,4 @@ This workspace contains a simple Android app and a sample Node.js backend API fo
 3. Create `.env` from `.env.example`.
 4. Run `node index.js`
 
-## Testing
-- Use the app to send OTP by email.
-- Enter the OTP and verify.
-- After successful verification, the app opens the homepage screen.
-- For emulator use `10.0.2.2` as backend host.
-- For a physical device use your computer's LAN IP, for example `API_BASE_URL=http://192.168.1.20:3000/`.
+
